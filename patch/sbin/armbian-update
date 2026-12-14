@@ -13,7 +13,7 @@ readonly VERSION_PREFIXES_DEFAULT="6.1 7.3 7.4"
 readonly VERSION_PREFIXES_ALL="6.1 6.12 6.15 6.16 6.17 6.18 6.19 7.0 7.1 7.2 7.3 7.4"
 VERSION_PREFIXES="${VERSION_PREFIXES_DEFAULT}"
 VERSION_TOP="5"
-readonly -a PROXIES=("gh-proxy.com" "ghproxy.net" "ghfast.top")
+readonly -a PROXIES=("gh-proxy.com" "fastgit.cc" "ghfast.top")
 
 readonly STEPS="[\033[95m 步骤 \033[0m]"
 readonly INFO="[\033[94m 信息 \033[0m]"
