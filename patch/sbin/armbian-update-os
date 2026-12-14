@@ -10,7 +10,7 @@ set -o pipefail
 readonly ARMBIAN_RELEASE_FILE="/etc/armbian-release"
 readonly OS_RELEASE_FILE="/etc/os-release"
 GITHUB_REPO="Zane-E/Armbian-Actions"
-readonly -a PROXIES=("gh-proxy.com" "ghproxy.net" "ghfast.top")
+readonly -a PROXIES=("gh-proxy.com" "fastgit.cc" "ghfast.top")
 
 readonly STEPS="[\033[95m 步骤 \033[0m]"
 readonly INFO="[\033[94m 信息 \033[0m]"
